@@ -3,7 +3,7 @@
 
 My use case was:
 
-```
+```swift
 var flipCount = 0 {
         // didSet observeing flipCount and whet it changes, didSet will execute
         didSet {
