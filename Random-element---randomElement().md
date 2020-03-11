@@ -8,4 +8,4 @@ import UIKit
 imageView.image = someArray.randomElement()
 ```
 
-[Documentation for more details](https://developer.apple.com/documentation/swift/array/2994747-randomelement)
+[For more details click here](https://developer.apple.com/documentation/swift/array/2994747-randomelement)
