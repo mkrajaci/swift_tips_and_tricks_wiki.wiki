@@ -11,4 +11,4 @@ var flipCount = 0 {
         }
     }
 ```
-[Documentation](https://docs.swift.org/swift-book/LanguageGuide/Properties.html)
+[For more details click here](https://docs.swift.org/swift-book/LanguageGuide/Properties.html)
