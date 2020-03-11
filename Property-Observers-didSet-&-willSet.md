@@ -1,7 +1,7 @@
 * didSet is called immediately after the new value is stored
 * willSet is called just before the value is stored
 
-My use case was:
+My use case was to update label when variable flipCount was changed:
 
 ```swift
 var flipCount = 0 {
