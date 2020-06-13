@@ -3,7 +3,7 @@ Here you will find my tips & tricks for Swift programming language. This wiki is
 UI Design
 * [Align two elements next to each other](https://github.com/mkrajaci/swift_tips_and_tricks_wiki/wiki/Align-two-elements-next-to-each-other)
 * [Adding view heigh 30% to super view](https://github.com/mkrajaci/swift_tips_and_tricks_wiki/wiki/Adding-view-heigh-30%25-to-super-view)
-* [Multiline Label or Linebreak](https://github.com/mkrajaci/swift_tips_and_tricks_wiki/wiki/Multiline-Label-or-Linebreak)
+* [Multiline label or linebreak](https://github.com/mkrajaci/swift_tips_and_tricks_wiki/wiki/Multiline-Label-or-Linebreak)
 
 ***
 
