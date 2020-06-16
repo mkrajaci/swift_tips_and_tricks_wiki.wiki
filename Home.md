@@ -8,6 +8,8 @@ UI Design
 * [Align two elements next to each other](https://github.com/mkrajaci/swift_tips_and_tricks_wiki/wiki/Align-two-elements-next-to-each-other)
 * [Adding view heigh 30% to super view](https://github.com/mkrajaci/swift_tips_and_tricks_wiki/wiki/Adding-view-heigh-30%25-to-super-view)
 * [Using content compression resistance priority](https://github.com/mkrajaci/swift_tips_and_tricks_wiki/wiki/Using-content-compression-resistance-priority)
+* [Using content hugging priority
+](https://github.com/mkrajaci/swift_tips_and_tricks_wiki/wiki/Using-content-hugging-priority)
 * [Multiline label or linebreak](https://github.com/mkrajaci/swift_tips_and_tricks_wiki/wiki/Multiline-Label-or-Linebreak)
 
 ***
