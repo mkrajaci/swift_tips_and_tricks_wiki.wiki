@@ -10,6 +10,8 @@ UI Design
 * [Using content compression resistance priority](https://github.com/mkrajaci/swift_tips_and_tricks_wiki/wiki/Using-content-compression-resistance-priority)
 * [Using content hugging priority
 ](https://github.com/mkrajaci/swift_tips_and_tricks_wiki/wiki/Using-content-hugging-priority)
+* [Screen size adjusting size classes
+](https://github.com/mkrajaci/swift_tips_and_tricks_wiki/wiki/Screen-size-adjusting---size-classes)
 * [Multiline label or linebreak](https://github.com/mkrajaci/swift_tips_and_tricks_wiki/wiki/Multiline-Label-or-Linebreak)
 
 ***
