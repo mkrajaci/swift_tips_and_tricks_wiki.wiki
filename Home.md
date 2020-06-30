@@ -17,6 +17,7 @@ UI Design
 ***
 
 * [didSet & willSet - Property observers](https://github.com/mkrajaci/swift_tips_and_tricks_wiki/wiki/Property-Observers-didSet-&-willSet)
+* [Int.random() - Random Int](https://github.com/mkrajaci/swift_tips_and_tricks_wiki/wiki/Random-Int--Random())
 * [randomElement() - Random element](https://github.com/mkrajaci/swift_tips_and_tricks_wiki/wiki/Random-element---randomElement())
 * [shuffle() - Shuffle Array](https://github.com/mkrajaci/swift_tips_and_tricks_wiki/wiki/shuffle()-Shuffle-Array)
 * [Extensions](https://github.com/mkrajaci/swift_tips_and_tricks_wiki/wiki/Extensions)
